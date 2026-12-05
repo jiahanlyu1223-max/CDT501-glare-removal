@@ -1,8 +1,11 @@
 # CDT501 Group Project — Glare-Aware Restoration of Behind-Glass Artwork Photos
 # CDT501 小组项目 — 隔展柜玻璃拍摄的文物照片去反光复原
 
-**Status / 状态**: prototype working, benchmark reproducible, report in progress
-／ 原型可运行、基准可复现、报告撰写中
+**Status / 状态**: report submitted (5 December 2026); prototype and benchmark reproducible
+／ 报告已提交（2026-12-05）；原型与基准可复现
+
+This public repository is the code link cited in Appendix A of the group report.
+／ 本公开仓库即小组报告 Appendix A 中给出的代码链接。
 
 ---
 
