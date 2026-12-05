@@ -1,0 +1,17 @@
+final sweep: (pct_bright, exponent) x severity, 15 images each
+
+severity      78/0.5    78/0.6    78/0.7    74/0.5    74/0.6    82/0.6  identity
+--------------------------------------------------------------------------------
+weak           22.79     22.56     22.34     22.64     22.41     22.75     24.51
+medium         19.65     19.79     19.89     19.72     19.86     19.66     18.27
+strong         16.11     16.30     16.47     16.25     16.47     16.09     14.69
+
+sum over the three levels (higher is better; used only to pick one setting)
+  pct_bright=78, expo=0.50  ->  58.55
+  pct_bright=78, expo=0.60  ->  58.65
+  pct_bright=78, expo=0.70  ->  58.70
+  pct_bright=74, expo=0.50  ->  58.62
+  pct_bright=74, expo=0.60  ->  58.74
+  pct_bright=82, expo=0.60  ->  58.50
+
+BEST: pct_bright=74, exponent=0.60  (sum 58.74)

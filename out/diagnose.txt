@@ -1,0 +1,23 @@
+bottleneck diagnosis: mask vs restoration
+images=15  long edge=600px
+
+### weak
+  mask coverage : detected 19.5%  |  true 12.2%   (recall 160%)
+  no processing : 24.51 dB
+  A detected    : 23.79 dB
+  B oracle mask : 24.81 dB   (gain over A: +1.02)
+  C oracle lyr  : 29.14 dB   (gain over B: +4.33)
+
+### medium
+  mask coverage : detected 20.9%  |  true 60.5%   (recall 35%)
+  no processing : 18.27 dB
+  A detected    : 18.58 dB
+  B oracle mask : 18.68 dB   (gain over A: +0.09)
+  C oracle lyr  : 25.81 dB   (gain over B: +7.13)
+
+### strong
+  mask coverage : detected 23.0%  |  true 87.0%   (recall 26%)
+  no processing : 14.69 dB
+  A detected    : 14.87 dB
+  B oracle mask : 15.02 dB   (gain over A: +0.14)
+  C oracle lyr  : 22.80 dB   (gain over B: +7.79)

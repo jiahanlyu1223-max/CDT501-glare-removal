@@ -1,0 +1,12 @@
+mask brightness threshold sweep, fixed division exponent 0.50
+
+severity         P78       P84       P88       P92  identity  illum_div
+-----------------------------------------------------------------------
+weak           22.79     23.08     23.38     23.66     24.51      19.35
+  cover%        19.5      14.9      11.7       8.2
+
+medium         19.65     19.45     19.22     18.94     18.27      18.45
+  cover%        20.9      15.7      12.1       8.5
+
+strong         16.11     15.82     15.60     15.34     14.69      16.25
+  cover%        23.0      17.3      13.3       9.3

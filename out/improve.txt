@@ -1,0 +1,7 @@
+variant comparison (15 images, seed 0, 600 px)
+
+severity      v0 current    v1 sharper     v2 divide     v3 invert   identity
+-----------------------------------------------------------------------------
+weak               23.79         23.43         22.79         23.69      24.51
+medium             18.58         18.72         19.65         18.61      18.27
+strong             14.87         14.94         16.11         14.89      14.69

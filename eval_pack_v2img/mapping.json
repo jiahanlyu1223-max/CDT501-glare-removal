@@ -1,0 +1,92 @@
+[
+  {
+    "photo": "P01",
+    "source": "微信图片_20261118171158_565_130.jpg",
+    "versions": {
+      "b": "original",
+      "a": "division",
+      "c": "ours"
+    }
+  },
+  {
+    "photo": "P02",
+    "source": "微信图片_20261118164308_543_130.jpg",
+    "versions": {
+      "a": "original",
+      "b": "division",
+      "c": "ours"
+    }
+  },
+  {
+    "photo": "P03",
+    "source": "微信图片_20261118171158_583_130.jpg",
+    "versions": {
+      "b": "original",
+      "a": "division",
+      "c": "ours"
+    }
+  },
+  {
+    "photo": "P04",
+    "source": "微信图片_20261118171158_567_130.jpg",
+    "versions": {
+      "c": "original",
+      "b": "division",
+      "a": "ours"
+    }
+  },
+  {
+    "photo": "P05",
+    "source": "微信图片_20261118171158_588_130.jpg",
+    "versions": {
+      "b": "original",
+      "c": "division",
+      "a": "ours"
+    }
+  },
+  {
+    "photo": "P06",
+    "source": "微信图片_20261118171158_589_130.jpg",
+    "versions": {
+      "a": "original",
+      "c": "division",
+      "b": "ours"
+    }
+  },
+  {
+    "photo": "P07",
+    "source": "微信图片_20261118171158_578_130.jpg",
+    "versions": {
+      "a": "original",
+      "b": "division",
+      "c": "ours"
+    }
+  },
+  {
+    "photo": "P08",
+    "source": "微信图片_20261118171158_586_130.jpg",
+    "versions": {
+      "c": "original",
+      "b": "division",
+      "a": "ours"
+    }
+  },
+  {
+    "photo": "P09",
+    "source": "微信图片_20261118171158_575_130.jpg",
+    "versions": {
+      "a": "original",
+      "c": "division",
+      "b": "ours"
+    }
+  },
+  {
+    "photo": "P10",
+    "source": "微信图片_20261118164308_546_130.jpg",
+    "versions": {
+      "a": "original",
+      "b": "division",
+      "c": "ours"
+    }
+  }
+]

@@ -1,0 +1,21 @@
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# intermediate experiment runs (keep the final ones only)
+out/smoke/
+out/smoke2/
+out/smoke3/
+out/smoke4/
+out/check/
+
+# editor / OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# NOTE: data/real/ is kept on purpose -- it is the evidence set for the report.
+#       It must not be redistributed outside this course (see README licensing).

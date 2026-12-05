@@ -1,0 +1,7 @@
+# CDT501 glare project — runtime requirements
+# Core pipeline: numpy + Pillow only (no GPU, no training, no opencv)
+numpy>=1.24
+Pillow>=9.0
+# Only needed for the evaluation workbook scripts (make_eval_pack.py,
+# analyze_eval_pack.py, analyze_ratings.py)
+openpyxl>=3.1

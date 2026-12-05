@@ -1,0 +1,21 @@
+painting-wise validation (no parameter chosen on a painting it is tested on)
+paintings=15  grid=[(78, 0.5), (78, 0.6), (78, 0.7), (74, 0.6), (82, 0.6)]
+
+single split: tune on 10 paintings, hold out 5
+  chosen on tuning set : pct_bright=74, exponent=0.60
+
+  severity    held-out ours   identity  illum_div  gain vs ident
+  weak                23.74      24.36      21.06          -0.61
+  medium              21.85      20.10      20.94          +1.76
+  strong              18.96      17.04      19.35          +1.92
+
+5-fold painting-wise rotation (each fold holds out 3 paintings)
+  fold  chosen                weak   medium   strong
+  1     78/0.70              19.17    17.83    15.49
+  2     74/0.60              23.37    21.27    17.53
+  3     74/0.60              22.49    19.34    15.02
+  4     74/0.60              23.81    20.82    17.36
+  5     74/0.60              22.98    19.96    16.96
+
+  mean                       22.37    19.84    16.47
+  std                         1.66     1.21     1.02
